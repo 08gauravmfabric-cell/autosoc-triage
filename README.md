@@ -21,7 +21,7 @@ events into a few triaged incidents, with a decision and a reason for each.
 - Blocking actions are simulated; nothing is actually blocked
 - Hours saved is an estimate based on an adjustable minutes-per-alert assumption
 - Currently covers SSH brute force only
-
+- Public demo: do not upload sensitive or production logs.
 ## Roadmap
 Phishing email triage, DoS/DDoS request-rate detection, live
 AbuseIPDB enrichment, Discord alerts for high-severity events.
